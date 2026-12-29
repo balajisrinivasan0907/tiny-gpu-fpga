@@ -1,0 +1,4 @@
+﻿"Program","Pictures","Seconds recorded","Game fps (average)","Game fps (lowest)","Fps possible (average)","Fps possible (slowest frame)","USB pictures per second","Draw time us (average)","Clear time us","Pixels per frame","Instructions per frame","Drawing efficiency %","GPU busy % (average)","GPU busy % (highest)","Pixel rate million/s","Most cubes","Most cubes inside 60 fps budget","Chip temperature C","Core voltage V","LUTs","Power W (Vivado estimate)"
+"racer","7286","308.9","60","58.8","619","600.9","23.6","79","1536","2801","227","70.9","9.7","10","35.5","","","53.4","1.002","937","0.214"
+"space","8999","369.9","60","58.4","619","615.1","24.3","80","1536","582","841","14.6","9.7","9.8","7.3","","","49.8","1.002","962","0.216"
+"storm","7519","311.9","60","58.5","312","63.1","24.1","1672.5","1536","48180","8861","57.6","19.3","95.1","28.8","913","913","51.6","1.003","884","0.216"

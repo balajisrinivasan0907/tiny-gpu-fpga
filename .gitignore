@@ -1,0 +1,12 @@
+# made again by the scripts, or kept only on the laptop
+/code/build/
+/code/media/
+/linkedin/
+/old_first_version/
+*.zip
+*.avi
+*.vvp
+*.log
+*.jou
+.Xil/
+vivado_*/

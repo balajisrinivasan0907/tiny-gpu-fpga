@@ -1,0 +1,1 @@
+﻿CHIP temperature 51.6 C, VCCINT 1.003 V, VCCAUX 1.797 V

@@ -1,0 +1,34 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Tue Dec 29 17:38:00 2026
+| Host         : (removed) running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file tiny_gpu_build/board/utilization.txt
+| Design       : board_top
+| Device       : xc7z007sclg400-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+-------------+------------+------------+---------+------+------+--------+--------+------------+
+|    Instance   |    Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+-------------+------------+------------+---------+------+------+--------+--------+------------+
+| board_top     |       (top) |        937 |        937 |       0 |    0 | 1373 |     27 |      0 |          1 |
+|   (board_top) |       (top) |        213 |        213 |       0 |    0 |  865 |      0 |      0 |          0 |
+|   gpu         |    tiny_gpu |        686 |        686 |       0 |    0 |  489 |      0 |      0 |          1 |
+|     (gpu)     |    tiny_gpu |        400 |        400 |       0 |    0 |  337 |      0 |      0 |          1 |
+|     line_unit | line_drawer |        176 |        176 |       0 |    0 |   91 |      0 |      0 |          0 |
+|     rect_unit | rect_filler |        112 |        112 |       0 |    0 |   61 |      0 |      0 |          0 |
++---------------+-------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
