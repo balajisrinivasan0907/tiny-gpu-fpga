@@ -10,3 +10,14 @@
 *.jou
 .Xil/
 vivado_*/
+video_card/build/
+video_card/old_text_version/build/
+video_card/*.hex
+video_card_schematic/build/
+video_card_schematic/*.hex
+video_card_video/build/
+video_card_video/converted/
+video_card_video/*.hex
+video_card_video/my_videos/
+video_card*/preview.png
+video_card_schematic/results/board_window_screen.png
